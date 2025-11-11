@@ -1,0 +1,86 @@
+<section class="about-us py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 mt-5">About Us</h2>
+
+    <div class="mb-5 text-center">
+      <p class="text-center fs-5">
+        A <strong>Hospital Management System (HMS)</strong> is an all-in-one
+        digital platform that transforms the way healthcare institutions
+        operate. It provides a centralized solution for managing every aspect of
+        hospital workflow including patient registration, appointment
+        scheduling, electronic health records, doctor and staff management,
+        billing, pharmacy inventory, lab diagnostics, and administrative
+        reporting. By replacing manual processes with automated tools, HMS helps
+        reduce human errors, eliminate paperwork, and accelerate service
+        delivery.
+      </p>
+    </div>
+
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <img
+          src="/assets/img/img3.jpg"
+          alt="Hospital Team"
+          class="img-fluid rounded shadow"
+        />
+      </div>
+      <div class="col-md-6">
+        <p class="lead fw-bold">
+          Welcome to HealthCarePro, a comprehensive Hospital Management System
+          designed to transform the way healthcare facilities operate and serve
+          patients.
+        </p>
+        <p>
+          Our goal is to digitalize hospital operations from patient
+          registration to billing all through a secure and easy-to-use platform.
+        </p>
+      </div>
+    </div>
+
+    <div class="row mb-5">
+      <div class="col-md-6 d-flex" *ngFor="let item of missionVision">
+        <div class="card shadow-sm flex-fill">
+          <div class="card-body d-flex flex-column">
+            <h4 class="card-title">{{ item.icon }} {{ item.title }}</h4>
+            <p class="card-text mt-auto">{{ item.text }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mb-5">
+      <div class="col-md-6">
+        <h4 class="mb-3">⚙️ Key Features</h4>
+        <ul class="list-group">
+          <li class="list-group-item" *ngFor="let feature of keyFeatures">
+            ✔ {{ feature }}
+          </li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <img
+          src="/assets/img/img5.png"
+          alt="Technology in Healthcare"
+          class="img-fluid rounded shadow"
+        />
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <h5>📞 Need help or a demo?</h5>
+      <p>
+        Contact our support team at
+        <a
+          href="mailto:info&#64;hospitalms.com"
+          class="text-decoration-none fw-bold"
+          >info&#64;hospitalms.com</a
+        >
+        or visit our
+        <a routerLink="/contact" class="text-decoration-none fw-bold"
+          >Contact Us</a
+        >
+        page.
+      </p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+footer {
+  border-top: 1px solid #dee2e6;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.container {
+  max-width: 100%;
+}
+
+footer .nav {
+  margin-bottom: 0;
+}
+
+footer .nav-link {
+  color: #6c757d;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+footer .nav-link:hover {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+
+.custom-footer-gradient {
+  background: linear-gradient(to left, #3f51b5, #9c27b0);
+  z-index: 1030;
+}

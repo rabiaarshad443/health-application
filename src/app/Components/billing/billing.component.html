@@ -1,0 +1,53 @@
+<section class="py-5 bg-light mt-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Billing & Invoices</h2>
+
+    <div class="row text-center mb-5">
+      <div class="col-md-6 col-lg-3 mb-4" *ngFor="let stat of billingStats">
+        <div class="card shadow-sm border-0 h-100">
+          <div class="card-body">
+            <i class="bi fs-1 text-primary mb-3" [ngClass]="stat.icon"></i>
+            <h5 class="card-title">{{ stat.title }}</h5>
+            <p class="card-text fw-bold">{{ stat.value }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="table-responsive mb-5">
+      <table class="table table-bordered table-striped">
+        <thead class="table-primary">
+          <tr>
+            <th>Invoice ID</th>
+            <th>Patient Name</th>
+            <th>Date</th>
+            <th>Amount (PKR)</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let invoice of invoices">
+            <td>{{ invoice.id }}</td>
+            <td>{{ invoice.patient }}</td>
+            <td>{{ invoice.date }}</td>
+            <td>{{ invoice.amount }}</td>
+            <td>
+              <span
+                class="badge"
+                [ngClass]="{
+                  'bg-success': invoice.status === 'Paid',
+                  'bg-warning text-dark': invoice.status === 'Pending'
+                }"
+                >{{ invoice.status }}</span
+              >
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-primary px-4">Generate New Invoice</button>
+    </div>
+  </div>
+</section>

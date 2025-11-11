@@ -1,0 +1,98 @@
+<section class="py-5 bg-white border-bottom mt-5">
+  <div class="container">
+    <h2 class="text-center mb-4">For Our Patients</h2>
+    <p class="text-center fs-5 mb-5">
+      We offer personalized care, seamless registration, and modern digital
+      tools to make your health journey smooth and secure.
+    </p>
+
+    <div class="row text-center mb-5">
+      <div class="col-md-6 col-lg-3 mb-4" *ngFor="let item of services">
+        <div class="card shadow-sm border-0 h-100">
+          <img
+            [src]="item.image"
+            [alt]="item.title"
+            class="img-fluid mb-3"
+            style="width: 100%; object-fit: cover; border-radius: 10px"
+          />
+          <div class="card-body">
+            <h5 class="card-title">{{ item.title }}</h5>
+            <p class="card-text">{{ item.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="text-center mb-4">Patient Journey</h4>
+    <ol class="list-group list-group-numbered mb-5">
+      <li class="list-group-item" *ngFor="let step of patientSteps">
+        {{ step }}
+      </li>
+    </ol>
+
+    <section class="bg-light py-5 border-top border-bottom">
+      <div class="container">
+        <h3 class="text-center mb-4">Why Patients Trust Us</h3>
+        <div class="row text-center">
+          <div class="col-md-3 mb-4" *ngFor="let stat of patientStats">
+            <i class="bi fs-1 text-primary" [ngClass]="stat.icon"></i>
+            <h2 class="fw-bold mt-2">{{ stat.number | number }}</h2>
+            <p>{{ stat.label }}</p>
+          </div>
+        </div>
+
+        <div class="card shadow-lg p-4 mt-5 border-0">
+          <div class="row align-items-center">
+            <div class="col-md-2">
+              <img
+                src="assets/img/smily.png"
+                alt="Happy Patient"
+                class="img-fluid rounded-circle shadow"
+              />
+            </div>
+            <div class="col-md-10">
+              <p class="mb-2 fs-5">
+                "I was amazed by the seamless process, friendly staff, and quick
+                access to my health records!"
+              </p>
+              <h6 class="mb-0">Zara Khalid, Lahore</h6>
+            </div>
+          </div>
+        </div>
+
+        <section class="py-5 bg-white border-top border-bottom">
+          <div class="container">
+            <h2 class="text-center mb-5">Patient Management & Care</h2>
+
+            <div class="row g-4">
+              <div
+                class="col-md-6 col-lg-3"
+                *ngFor="let item of patientManagement"
+              >
+                <div class="card shadow-sm border-0 h-100">
+                  <img
+                    [src]="item.image"
+                    [alt]="item.title"
+                    class="card-img-top img-fluid object-fit-cover"
+                    style="height: 200px"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">{{ item.title }}</h5>
+                    <p class="card-text">{{ item.description }}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="text-center mt-5" style="margin-bottom: 80px">
+          <h5 class="mb-3">Want the same care experience?</h5>
+          <a routerLink="/contact" class="btn btn-outline-success px-4"
+            >Talk to Support</a
+          >
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
